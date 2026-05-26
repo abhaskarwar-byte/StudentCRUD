@@ -1,0 +1,19 @@
+# Password file
+src/main/webapp/WEB-INF/db.properties
+
+# Eclipse files
+.metadata/
+.classpath
+.project
+.settings/
+
+# Build folders
+build/
+target/
+
+# Tomcat
+Servers/
+
+# OS files
+.DS_Store
+Thumbs.db
